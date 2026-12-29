@@ -1,0 +1,16 @@
+{
+  "name": "LeemCut — Free CapCut Alternative for Android",
+  "short_name": "LeemCut",
+  "description": "Free video editor for Android and CapCut alternative with no watermark, 4K export, auto captions, and all pro features unlocked.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d111d",
+  "theme_color": "#0d111d",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

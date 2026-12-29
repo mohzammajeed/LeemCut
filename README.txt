@@ -1,4 +1,13 @@
-1. In index.html and support.html replace YOUR-SITE.pages.dev with your real address.
-2. Edit config.js: APK link, version, size, Android version, offline answer, images, socials, donation numbers.
-3. Images: WebP, about 400px wide, under 40 KB each, in an img folder.
-4. Upload this folder to Cloudflare Pages or GitHub Pages. Cloudflare limits each file to 25 MiB.
+# LeemCut Website
+
+Static landing page for **LeemCut** — a free CapCut alternative for Android with no watermark and no Pro paywall.
+
+## Setup Checklist
+
+1. **Add the built APK**:
+   - Place `LeemCut.apk` beside `index.html`, **or** upload it to a GitHub Release and set `apkUrl` in `config.js` to that direct download URL. (Note: Cloudflare Pages limits individual static files to 25 MiB; GitHub Releases supports larger APKs.)
+   - Set `apkAvailable: true` in `config.js` once the APK is live.
+2. **Update your domain**:
+   - Replace `https://leemcut.pages.dev` in `index.html`, `support.html`, `robots.txt`, and `sitemap.xml` if you deploy to a different URL (for example, `https://mohzammajeed.github.io/LeemCut`).
+3. **Edit details**:
+   - Update `version`, `size`, `minAndroid`, `socials`, and `donate` numbers in `config.js`.
