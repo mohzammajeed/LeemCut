@@ -1,10 +1,10 @@
 // Edit only this file to update site details, APK download link, and previews.
 window.LC = {
   apkUrl: "LeemCut.apk",      // Upload LeemCut.apk beside index.html, or paste a direct https release URL
-  apkAvailable: false,        // Set to true once LeemCut.apk is uploaded or linked
+  apkAvailable: true,         // Set to true once LeemCut.apk is uploaded or linked
   version: "1.0.0",
-  size: "24 MB",
-  minAndroid: "8.0",
+  size: "23 MB",
+  minAndroid: "7.0",
   offline: {
     en: "Core editing, trimming, transitions, keyframes, and local exports work offline. Online tools such as cloud templates or caption models may need internet.",
     ur: "بنیادی ایڈیٹنگ، کٹنگ، ٹرانزیشنز، کی فریمز اور لوکل ایکسپورٹ بغیر انٹرنیٹ چلتے ہیں۔ کچھ آن لائن ٹولز کے لیے انٹرنیٹ درکار ہو سکتا ہے۔"
