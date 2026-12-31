@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "kind": "transition",
+  "transition": "ZOOM_IN",
+  "durationMs": 600
+}

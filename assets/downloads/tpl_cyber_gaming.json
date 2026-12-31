@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "CYBERPUNK",
+  "effect": "CHROMATIC",
+  "speedCurve": "BULLET",
+  "clipCount": 4,
+  "durationSec": 16,
+  "aspectRatio": "RATIO_16_9",
+  "accentColorHex": 4282595530
+}

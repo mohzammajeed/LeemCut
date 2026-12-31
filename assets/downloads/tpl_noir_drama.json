@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "NOIR",
+  "effect": "FILM_GRAIN",
+  "speedCurve": "HERO",
+  "clipCount": 3,
+  "durationSec": 14,
+  "aspectRatio": "RATIO_3_4",
+  "accentColorHex": 4281549141
+}

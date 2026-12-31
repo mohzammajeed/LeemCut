@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "overlay",
+  "blend": "OVERLAY",
+  "opacity": 0.35,
+  "asset": "ovl_grain.png"
+}

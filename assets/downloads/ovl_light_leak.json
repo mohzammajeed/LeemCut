@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "kind": "overlay",
+  "blend": "SCREEN",
+  "opacity": 0.6,
+  "asset": "ovl_light_leak.png"
+}

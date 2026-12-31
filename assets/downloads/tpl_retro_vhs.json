@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "VINTAGE_90S",
+  "effect": "VHS_GLITCH",
+  "speedCurve": "JUMP_CUT",
+  "clipCount": 4,
+  "durationSec": 12,
+  "aspectRatio": "RATIO_4_5",
+  "accentColorHex": 4288614969
+}

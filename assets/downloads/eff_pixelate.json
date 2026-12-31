@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "kind": "effect",
+  "effect": "PIXELATE",
+  "intensity": 0.7
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "WARM_SUNSET",
+  "effect": "VIGNETTE_DARK",
+  "speedCurve": "FLASH_IN",
+  "clipCount": 6,
+  "durationSec": 24,
+  "aspectRatio": "RATIO_16_9",
+  "accentColorHex": 4278413729
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "TEAL_ORANGE",
+  "effect": "FLASH_WHITE",
+  "speedCurve": "MONTAGE",
+  "clipCount": 5,
+  "durationSec": 15,
+  "aspectRatio": "RATIO_9_16",
+  "accentColorHex": 4279203438
+}

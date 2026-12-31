@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "kind": "transition",
+  "transition": "FADE_BLACK",
+  "durationMs": 600
+}

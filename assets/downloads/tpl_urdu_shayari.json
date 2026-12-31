@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "kind": "template",
+  "filter": "MOODY",
+  "effect": "FILM_GRAIN",
+  "speedCurve": "HERO",
+  "clipCount": 3,
+  "durationSec": 18,
+  "aspectRatio": "RATIO_9_16",
+  "accentColorHex": 4283178389
+}
