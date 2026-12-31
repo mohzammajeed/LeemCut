@@ -2,6 +2,6 @@
   "schema": 1,
   "app": "leemcut",
   "catalogUrl": "https://leemcut.vercel.app/assets/catalog.json",
-  "supportUrl": "https://leemcut.vercel.app/support",
+  "supportUrl": "https://leemcut.vercel.app/support.html",
   "minAppVersion": 1
 }
